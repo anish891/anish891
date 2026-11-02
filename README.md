@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I am Anish Tejwani</h1>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;AI+Agent+Engineer;Next.js+%2F+Node.js+%2F+TypeScript;Python+%2F+FastAPI+%2F+Graph+Databases&color=0D9488&center=true&width=500&height=50" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?lines=Full-Stack+Developer;AI+Engineer;Next.js+%2F+Node.js+%2F+TypeScript;Python+%2F+FastAPI+%2F+Graph+Databases&color=0D9488&center=true&width=500&height=50" alt="Typing SVG" />
 </div>
 
 <p align="center">

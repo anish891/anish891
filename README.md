@@ -17,7 +17,7 @@
 ---
 
 ### 🚀 Summary
-I build LLM agents that are safe to run on real systems: bounded tools, deterministic checks, evals in CI, and human approval before anything irreversible happens. By day I build agents and multi-agent systems at TCS with LangChain, CrewAI and LangGraph. On the side I build agents that have to prove they work, with benchmarks against an LLM-only baseline.
+I build LLM agents that are safe to run on real systems: bounded tools, deterministic checks, evals in CI, and human approval before anything irreversible happens. By day I build agents and multi-agent systems with LangChain, CrewAI and LangGraph. On the side I build agents that have to prove they work, with benchmarks against an LLM-only baseline.
 
 ---
 
